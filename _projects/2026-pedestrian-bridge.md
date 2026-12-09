@@ -18,16 +18,16 @@ Requirements for the bridge consist of bearing a pedestrian load of 30kN. It mus
 ## Initial Truss Designs and Why They Failed
 A King Post Truss was decided upon from the start, but several different cross-sections were attempted, which failed for several reasons involving breaching the factor of safety for yield and buckling. The final design also decreases the amount of material used by a significant amount due to the use of hollow square cross-sections instead of solid squares.
 
-Solid 10 x 10 mm: Failed buckling; Was attempted to get a basis for FSy and FSb.
-Solid 60 x 60 mm: Passed the buckling minimum, but attempted to find solutions that required less material.
-Hollow 60 x 60 x 5 mm: Failed buckling; Increase the moment of inertia on the next attempt.
-Hollow 80 x 80 x 4 mm: Passed yield and buckling while increasing total weight marginally.
+- **Solid 10 x 10 mm:** Failed buckling; Was attempted to get a basis for FSy and FSb.
+- **Solid 60 x 60 mm:** Passed the buckling minimum, but attempted to find solutions that required less material.
+- **Hollow 60 x 60 x 5 mm:** Failed buckling; Increase the moment of inertia on the next attempt.
+- **Hollow 80 x 80 x 4 mm:** Passed yield and buckling while increasing total weight marginally.
 
 ## Final Design Measurements
-King Post Truss
-80 x 80 x 4 mm hollow
-Aluminum Alloy 7075-T6
-Total Mass | 193.50 kg
+- **Truss Type** | King Post Truss
+- **Cross-Section** | 80 x 80 x 4 mm hollow
+- **Material** | Aluminum Alloy 7075-T6
+- **Total Mass** | 193.50 kg
 
 
 ## Project Design and Calculations

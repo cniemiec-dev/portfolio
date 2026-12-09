@@ -29,9 +29,15 @@ A King Post Truss was decided upon from the start, but several different cross-s
 - **Material** | Aluminum Alloy 7075-T6
 - **Total Mass** | 193.50 kg
 
+## Further Design Recommendations
+- Use smaller cross-sections for members in tension 
+- Increase the factor of safety in buckling. Currently satisfies requirement marginally.
 
 ## Project Design and Calculations
-[View Final Design Calculations](https://cniemiec-dev.github.io/portfolio/assets/Pedestrian-bridge-project.pdf)
+[Final Design Calculations](https://cniemiec-dev.github.io/portfolio/assets/Pedestrian-bridge-project.pdf)
 
 ## Final Design
-[View Final Design](https://cniemiec-dev.github.io/portfolio/assets/Pedestrian-bridge-final-design.pdf)
+[Final Design](https://cniemiec-dev.github.io/portfolio/assets/Pedestrian-bridge-final-design.pdf)
+
+## AI Disclosure 
+[AI Discosure](https://cniemiec-dev.github.io/portfolio/assets/Pedestrian-bridge-AI -disclosure.pdf)

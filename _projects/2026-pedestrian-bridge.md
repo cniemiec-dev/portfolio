@@ -40,4 +40,4 @@ A King Post Truss was decided upon from the start, but several different cross-s
 [Final Design](https://cniemiec-dev.github.io/portfolio/assets/Pedestrian-bridge-final-design.pdf)
 
 ## AI Disclosure 
-[AI Discosure](https://cniemiec-dev.github.io/portfolio/assets/Pedestrian-bridge-AI -disclosure.pdf)
+[AI Discosure](https://cniemiec-dev.github.io/portfolio/assets/Pedestrian-bridge-AI-disclosure.pdf)

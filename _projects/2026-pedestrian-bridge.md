@@ -5,7 +5,7 @@ description: Design and structural analysis of a lightweight pedestrian bridge.
 technologies:
   - Engineering Design
 featured: true
-image: /assets/images/bridge-design.jpg
+image: /assets/images/Bridge-design.jpg
 imagealt: King post truss pedestrian bridge
 ---
 
